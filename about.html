@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="CSS/base.css"> <!-- Linked CSS file -->
+    <link rel="stylesheet" href="CSS/mobile.css" media="screen and (max-width: 600px)"> <!-- Mobile styles (<=600px)-->
+    <link rel="stylesheet" href="CSS/tablet.css" media="screen and (min-width: 601px) and (max-width: 800px)"><!-- Tablet styles (601px – 800px) -->
+    <link rel="stylesheet" href="CSS/laptop.css" media="screen and (min-width: 801px)"><!-- laptops -->
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+       <div class="profile">
+           <img src="images/pfp.jpeg" alt="Chidimma's pfp" width="100">
+        </div>
+        <nav class="nav">
+            <ul class="clearfix">
+                <li class="element"><a href="index.html">home</a></li>
+                <li class="element"><a href="about.html">about</a></li>
+                <li class="element"><a href="projects.html">projects</a></li>
+                <li class="element"><a href="contact.html">contact</a></li>
+            </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="about">
+        <h1>Who I Am</h1>
+        <!-- Embedding picture-->
+        <img src="images/me.jpeg" alt="Chidimma's Portrait" width="240">
+        <p id="first">Hi! I’m Chidimma Onumaegbu, a Bachelor of IT student majoring in Technology Management at Ontario Tech University.</p>
+        <p class="second">I enjoy learning about technology, creating projects, and improving my coding and design skills. Welcome to my portfolio!</p>
+        <p class="second">Feel free to explore my projects and get in touch!</p>
+
+        <div id="wrapper">
+<h2>Intro Video</h2>
+<!-- Embedding Video-->
+<video width="320" height="240" controls poster="images/posterimage.jpg">
+<source src="media/introvideo.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+</div>
+
+    </section>
+
+</main>
+<footer>
+    <p>Copyright &copy; 2025 Chidimma</p>
+</footer>
+</body>
+</html>

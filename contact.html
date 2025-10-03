@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chidimma's Portfolio</title>
+    <link rel="stylesheet" href="CSS/base.css"> <!-- Linked CSS file -->
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="profile">
+           <img src="images/pfp.jpeg" alt="Chidimma's pfp" width="100">
+        </div>
+        <nav class="nav">
+            <ul class="clearfix">
+                <li class="element"><a href="index.html">Home</a></li>
+                <li class="element"><a href="about.html">About</a></li>
+                <li class="element"><a href="projects.html">Projects</a></li>
+                <li class="element"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+</header>
+
+<main>
+    <section id="contact">
+        <h1>Contact Me</h1>
+        <!-- Input form -->
+<form action="/action_page.php">
+  <label for="name"> Name:</label><br>
+  <input type="text" id="name" name="name" required minlength="2" maxlength="30" placeholder="Enter your name"><br>
+
+  <label for="email"> Email :</label><br>
+  <input type="email" id="email" name="email" required placeholder="you@example.com"><br>
+
+  <label for="cell"> Cell No.:</label><br>
+  <input type="tel" id="cell" name="cell" pattern="[0-9]{10}" required placeholder="1234567890"><br>
+
+  <label for="comments"> Comments:</label><br>
+  <textarea id="comments" name="comments" rows="4" cols="50" required placeholder="Type your message here"></textarea><br><br>
+<!-- Submit button -->
+  <input type="submit" value="Submit">
+</form>
+        <p>Email: <a href="mailto:chidimmaonumaegbu13@gmail.com">chidimmaonumaegbu13@gmail.com</a></p>
+        <p>LinkedIn: <a href="#">Chidimma onumaegbu</a></p>
+    </section>
+</main>
+<footer>
+    <p>Copyright &copy; 2025 Chidimma</p>
+</footer>
+</body>
+</html>
